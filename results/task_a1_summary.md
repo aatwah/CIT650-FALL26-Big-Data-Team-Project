@@ -16,4 +16,3 @@
 | Speed > 40 km/h | `26` |
 | **Total rows dropped** | **`86,135`** |
 | **Rows remaining after cleaning** | **`25,035,415`** |
-

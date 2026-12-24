@@ -23,4 +23,8 @@ curl -L --output-dir data/raw -O https://s3.amazonaws.com/tripdata/202507-citibi
 echo "Extracting all ZIP files..."
 unzip -o 'data/raw/*.zip' -d data/extracted/
 
+# 3. Delete the raw ZIP files after extraction to save disk space
+echo "Removing raw ZIP files to save space..."
+rm -f data/raw/*.zip
+
 echo "Done! All files are ready in ./data/extracted/"
