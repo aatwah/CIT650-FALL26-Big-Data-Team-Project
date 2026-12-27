@@ -15,3 +15,6 @@ ls -lh data/raw/ data/extracted/
 
 # 6. run Task A4: Route Ranking
 ./scripts/6_route_ranking.sh
+
+# 7. run Task A3: Hourly Demand Profile
+./scripts/5_hourly_demand_profile.sh

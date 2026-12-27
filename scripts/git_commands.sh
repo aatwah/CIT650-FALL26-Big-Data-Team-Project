@@ -30,4 +30,4 @@ git remote add origin https://github.com/aatwah/CIT650-FALL26-Big-Data-Team-Proj
 git push -u origin main
 
 # 5. git pull
-# git pull origin main  
+git pull origin main  
